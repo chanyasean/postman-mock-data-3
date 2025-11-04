@@ -1,0 +1,52 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Alice",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Bob",
+      "role": "user"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "product": "Laptop",
+      "quantity": 2,
+      "userId": 1
+    },
+    {
+      "id": 2,
+      "product": "Mouse",
+      "quantity": 5,
+      "userId": 2
+    },
+    {
+      "name": "Brielle",
+      "product": "Laptop",
+      "quantity": 1,
+      "id": 3
+    },
+    {
+      "name": "Roberto",
+      "product": "Laptop",
+      "quantity": 1,
+      "id": 4
+    },
+    {
+      "name": "Kevon",
+      "product": "Laptop",
+      "quantity": 1,
+      "id": 5
+    },
+    {
+      "product": "Keyboard",
+      "quantity": 3,
+      "userId": 1,
+      "id": 6
+    }
+  ]
+}
